@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "leviss.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin",
+    "CameraMixin",
+    "EntityMixin",
+    "FogMixin",
+    "FireTotemMixin",
+    "HandMixin",
+    "ItemEntityMixin",
+    "LevelMixin",
+    "OutlineMixin",
+    "OverlayAccessor",
+    "SkyMixin",
+    "WeatherMixin",
+    "AvatarAccessor",
+    "OptionsMixin",
+    "NameMixin",
+    "TabMixin",
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
